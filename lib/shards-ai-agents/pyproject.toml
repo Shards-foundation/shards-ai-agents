@@ -80,7 +80,7 @@ docling = [
     # which only the docling-core[chunking] extra provides.
     # docling-slim 2.132 requires docling-core>=2.98,<3. The root uv override
     # replaces that requirement, so the floor has to live here too.
-    "docling-core[chunking]>=2.98.0,<3",
+    "docling-core[chunking]>=2.110.0,<3",
 ]
 qdrant = [
     "qdrant-client[fastembed]~=1.14.3",
