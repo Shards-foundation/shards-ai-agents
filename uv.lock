@@ -1459,513 +1459,6 @@ wheels = [
 ]
 
 [[package]]
-name = "shards-ai-agents"
-source = { editable = "lib/shards-ai-agents" }
-dependencies = [
-    { name = "aiofiles" },
-    { name = "aiosqlite" },
-    { name = "appdirs" },
-    { name = "cel-python" },
-    { name = "chromadb" },
-    { name = "click" },
-    { name = "shards-ai-agents-cli" },
-    { name = "shards-ai-agents-core" },
-    { name = "httpx" },
-    { name = "instructor" },
-    { name = "json-repair" },
-    { name = "json5" },
-    { name = "jsonref" },
-    { name = "lancedb" },
-    { name = "mcp" },
-    { name = "oauthlib" },
-    { name = "openai" },
-    { name = "openpyxl" },
-    { name = "opentelemetry-api" },
-    { name = "opentelemetry-exporter-otlp-proto-http" },
-    { name = "opentelemetry-sdk" },
-    { name = "pdfplumber" },
-    { name = "portalocker" },
-    { name = "pydantic" },
-    { name = "pydantic-settings" },
-    { name = "pyjwt" },
-    { name = "python-dotenv" },
-    { name = "pyyaml" },
-    { name = "regex" },
-    { name = "tokenizers" },
-    { name = "tomli" },
-    { name = "tomli-w" },
-]
-
-[package.optional-dependencies]
-a2a = [
-    { name = "a2a-sdk" },
-    { name = "aiocache", extra = ["memcached", "redis"] },
-    { name = "httpx-auth" },
-    { name = "httpx-sse" },
-]
-anthropic = [
-    { name = "anthropic" },
-]
-aws = [
-    { name = "aiobotocore" },
-    { name = "boto3" },
-]
-azure-ai-inference = [
-    { name = "azure-ai-inference" },
-    { name = "azure-identity" },
-]
-bedrock = [
-    { name = "aiobotocore" },
-    { name = "boto3" },
-]
-docling = [
-    { name = "docling" },
-    { name = "docling-core", extra = ["chunking"] },
-]
-embeddings = [
-    { name = "tiktoken" },
-]
-file-processing = [
-    { name = "shards-ai-agents-files" },
-]
-google-genai = [
-    { name = "google-genai" },
-]
-litellm = [
-    { name = "litellm" },
-]
-mem0 = [
-    { name = "mem0ai" },
-]
-openpyxl = [
-    { name = "openpyxl" },
-]
-pandas = [
-    { name = "pandas" },
-]
-qdrant = [
-    { name = "qdrant-client", extra = ["fastembed"] },
-]
-qdrant-edge = [
-    { name = "qdrant-edge-py" },
-]
-tools = [
-    { name = "shards-ai-agents-tools" },
-]
-voyageai = [
-    { name = "voyageai" },
-]
-watson = [
-    { name = "ibm-watsonx-ai" },
-]
-
-[package.metadata]
-requires-dist = [
-    { name = "a2a-sdk", marker = "extra == 'a2a'", specifier = "~=0.3.10" },
-    { name = "aiobotocore", marker = "extra == 'aws'", specifier = "~=3.8.0" },
-    { name = "aiobotocore", marker = "extra == 'bedrock'", specifier = "~=3.8.0" },
-    { name = "aiocache", extras = ["memcached", "redis"], marker = "extra == 'a2a'", specifier = "~=0.12.3" },
-    { name = "aiofiles", specifier = "~=24.1.0" },
-    { name = "aiosqlite", specifier = "~=0.21.0" },
-    { name = "anthropic", marker = "extra == 'anthropic'", specifier = "~=0.73.0" },
-    { name = "appdirs", specifier = "~=1.4.4" },
-    { name = "azure-ai-inference", marker = "extra == 'azure-ai-inference'", specifier = "~=1.0.0b9" },
-    { name = "azure-identity", marker = "extra == 'azure-ai-inference'", specifier = ">=1.17.0,<2" },
-    { name = "boto3", marker = "extra == 'aws'", specifier = "~=1.43.46" },
-    { name = "boto3", marker = "extra == 'bedrock'", specifier = "~=1.43.46" },
-    { name = "cel-python", specifier = ">=0.5.0,<0.6" },
-    { name = "chromadb", specifier = "~=1.5.9" },
-    { name = "click", specifier = ">=8.1.7,<9" },
-    { name = "shards-ai-agents-cli", editable = "lib/cli" },
-    { name = "shards-ai-agents-core", editable = "lib/shards-ai-agents-core" },
-    { name = "shards-ai-agents-files", marker = "extra == 'file-processing'", editable = "lib/shards-ai-agents-files" },
-    { name = "shards-ai-agents-tools", marker = "extra == 'tools'", editable = "lib/shards-ai-agents-tools" },
-    { name = "docling", marker = "extra == 'docling'", specifier = "~=2.132.0" },
-    { name = "docling-core", extras = ["chunking"], marker = "extra == 'docling'", specifier = ">=2.98.0,<3" },
-    { name = "google-genai", marker = "extra == 'google-genai'", specifier = "~=1.65.0" },
-    { name = "httpx", specifier = "~=0.28.1" },
-    { name = "httpx-auth", marker = "extra == 'a2a'", specifier = "~=0.23.1" },
-    { name = "httpx-sse", marker = "extra == 'a2a'", specifier = "~=0.4.0" },
-    { name = "ibm-watsonx-ai", marker = "extra == 'watson'", specifier = "~=1.3.39" },
-    { name = "instructor", specifier = ">=1.3.3,<1.16" },
-    { name = "json-repair", specifier = "~=0.60.1" },
-    { name = "json5", specifier = "~=0.10.0" },
-    { name = "jsonref", specifier = "~=1.1.0" },
-    { name = "lancedb", specifier = ">=0.33.0,<1.0.0" },
-    { name = "litellm", marker = "extra == 'litellm'", specifier = ">=1.100.4,<1.100.5" },
-    { name = "mcp", specifier = ">=1.30.0,<2" },
-    { name = "mem0ai", marker = "extra == 'mem0'", specifier = ">=2.0.0,<3" },
-    { name = "oauthlib", specifier = ">=4.0.0,<5" },
-    { name = "openai", specifier = ">=2.30.0,<3" },
-    { name = "openpyxl", specifier = "~=3.1.5" },
-    { name = "openpyxl", marker = "extra == 'openpyxl'", specifier = "~=3.1.5" },
-    { name = "opentelemetry-api", specifier = ">=1.45.1,<2" },
-    { name = "opentelemetry-exporter-otlp-proto-http", specifier = ">=1.45.1,<2" },
-    { name = "opentelemetry-sdk", specifier = ">=1.45.1,<2" },
-    { name = "pandas", marker = "extra == 'pandas'", specifier = "~=2.2.3" },
-    { name = "pdfplumber", specifier = "~=0.11.4" },
-    { name = "portalocker", specifier = "~=2.7.0" },
-    { name = "pydantic", specifier = ">=2.11.9,<2.13" },
-    { name = "pydantic-settings", specifier = ">=2.14.2,<3" },
-    { name = "pyjwt", specifier = ">=2.15.0,<3" },
-    { name = "python-dotenv", specifier = ">=1.2.2,<2" },
-    { name = "pyyaml", specifier = "~=6.0" },
-    { name = "qdrant-client", extras = ["fastembed"], marker = "extra == 'qdrant'", specifier = "~=1.14.3" },
-    { name = "qdrant-edge-py", marker = "extra == 'qdrant-edge'", specifier = ">=0.6.0" },
-    { name = "regex", specifier = "~=2026.1.15" },
-    { name = "tiktoken", marker = "extra == 'embeddings'", specifier = ">=0.8.0,<0.13" },
-    { name = "tokenizers", specifier = ">=0.21,<1" },
-    { name = "tomli", specifier = "~=2.0.2" },
-    { name = "tomli-w", specifier = "~=1.1.0" },
-    { name = "voyageai", marker = "extra == 'voyageai'", specifier = "~=0.3.5" },
-]
-provides-extras = ["a2a", "anthropic", "aws", "azure-ai-inference", "bedrock", "docling", "embeddings", "file-processing", "google-genai", "litellm", "mem0", "openpyxl", "pandas", "qdrant", "qdrant-edge", "tools", "voyageai", "watson"]
-
-[[package]]
-name = "shards-ai-agents-cli"
-source = { editable = "lib/cli" }
-dependencies = [
-    { name = "appdirs" },
-    { name = "certifi" },
-    { name = "click" },
-    { name = "shards-ai-agents-core" },
-    { name = "cryptography" },
-    { name = "httpx" },
-    { name = "packaging" },
-    { name = "pydantic" },
-    { name = "pydantic-settings" },
-    { name = "pyjwt" },
-    { name = "python-dotenv" },
-    { name = "rich" },
-    { name = "textual" },
-    { name = "tomli" },
-    { name = "tomli-w" },
-    { name = "uv" },
-]
-
-[package.metadata]
-requires-dist = [
-    { name = "appdirs", specifier = "~=1.4.4" },
-    { name = "certifi", specifier = ">=2026.10.18" },
-    { name = "click", specifier = ">=8.1.7,<9" },
-    { name = "shards-ai-agents-core", editable = "lib/shards-ai-agents-core" },
-    { name = "cryptography", specifier = ">=42.0" },
-    { name = "httpx", specifier = "~=0.28.1" },
-    { name = "packaging", specifier = ">=23.0" },
-    { name = "pydantic", specifier = ">=2.11.9,<2.13" },
-    { name = "pydantic-settings", specifier = ">=2.14.2,<3" },
-    { name = "pyjwt", specifier = ">=2.15.0,<3" },
-    { name = "python-dotenv", specifier = ">=1.2.2,<2" },
-    { name = "rich", specifier = ">=13.7.1" },
-    { name = "textual", specifier = ">=7.5.0" },
-    { name = "tomli", specifier = "~=2.0.2" },
-    { name = "tomli-w", specifier = "~=1.1.0" },
-    { name = "uv", specifier = ">=0.13.4,<1" },
-]
-
-[[package]]
-name = "shards-ai-agents-core"
-source = { editable = "lib/shards-ai-agents-core" }
-dependencies = [
-    { name = "appdirs" },
-    { name = "cryptography" },
-    { name = "httpx" },
-    { name = "opentelemetry-api" },
-    { name = "opentelemetry-exporter-otlp-proto-http" },
-    { name = "opentelemetry-sdk" },
-    { name = "packaging" },
-    { name = "portalocker" },
-    { name = "pydantic" },
-    { name = "pyjwt" },
-    { name = "rich" },
-    { name = "tomli" },
-]
-
-[package.metadata]
-requires-dist = [
-    { name = "appdirs", specifier = "~=1.4.4" },
-    { name = "cryptography", specifier = ">=42.0" },
-    { name = "httpx", specifier = "~=0.28.1" },
-    { name = "opentelemetry-api", specifier = ">=1.45.1,<2" },
-    { name = "opentelemetry-exporter-otlp-proto-http", specifier = ">=1.45.1,<2" },
-    { name = "opentelemetry-sdk", specifier = ">=1.45.1,<2" },
-    { name = "packaging", specifier = ">=23.0" },
-    { name = "portalocker", specifier = "~=2.7.0" },
-    { name = "pydantic", specifier = ">=2.11.9,<2.13" },
-    { name = "pyjwt", specifier = ">=2.15.0,<3" },
-    { name = "rich", specifier = ">=13.7.1" },
-    { name = "tomli", specifier = "~=2.0.2" },
-]
-
-[[package]]
-name = "shards-ai-agents-devtools"
-source = { editable = "lib/devtools" }
-dependencies = [
-    { name = "click" },
-    { name = "openai" },
-    { name = "pygithub" },
-    { name = "python-dotenv" },
-    { name = "pyyaml" },
-    { name = "rich" },
-    { name = "tomlkit" },
-]
-
-[package.metadata]
-requires-dist = [
-    { name = "click", specifier = ">=8.1.7,<9" },
-    { name = "openai", specifier = ">=1.83.0,<3" },
-    { name = "pygithub", specifier = "~=1.59.1" },
-    { name = "python-dotenv", specifier = ">=1.2.2,<2" },
-    { name = "pyyaml", specifier = "~=6.0" },
-    { name = "rich", specifier = ">=13.9.4" },
-    { name = "tomlkit", specifier = "~=0.13.2" },
-]
-
-[[package]]
-name = "shards-ai-agents-files"
-source = { editable = "lib/shards-ai-agents-files" }
-dependencies = [
-    { name = "aiocache" },
-    { name = "aiofiles" },
-    { name = "av" },
-    { name = "pillow", version = "12.3.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
-    { name = "pillow", version = "13.0.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
-    { name = "pypdf" },
-    { name = "python-magic" },
-    { name = "tinytag" },
-]
-
-[package.metadata]
-requires-dist = [
-    { name = "aiocache", specifier = "~=0.12.3" },
-    { name = "aiofiles", specifier = "~=24.1.0" },
-    { name = "av", specifier = "~=13.0.0" },
-    { name = "pillow", marker = "python_full_version < '3.11'", specifier = ">=12.3.0,<13" },
-    { name = "pillow", marker = "python_full_version >= '3.11'", specifier = ">=13.0.0" },
-    { name = "pypdf", specifier = ">=6.21.2,<7" },
-    { name = "python-magic", specifier = ">=0.4.27" },
-    { name = "tinytag", specifier = ">=2.3.0,<3" },
-]
-
-[[package]]
-name = "shards-ai-agents-tools"
-source = { editable = "lib/shards-ai-agents-tools" }
-dependencies = [
-    { name = "beautifulsoup4", version = "4.13.5", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
-    { name = "beautifulsoup4", version = "4.15.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
-    { name = "shards-ai-agents" },
-    { name = "pymupdf" },
-    { name = "python-docx" },
-    { name = "pytube" },
-    { name = "requests" },
-    { name = "tiktoken" },
-    { name = "youtube-transcript-api" },
-]
-
-[package.optional-dependencies]
-apify = [
-    { name = "langchain-apify" },
-]
-azure-documentdb = [
-    { name = "azure-identity" },
-    { name = "pymongo", version = "4.18.2", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
-    { name = "pymongo", version = "4.19.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
-]
-beautifulsoup4 = [
-    { name = "beautifulsoup4", version = "4.13.5", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
-    { name = "beautifulsoup4", version = "4.15.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
-]
-bedrock = [
-    { name = "beautifulsoup4", version = "4.13.5", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
-    { name = "beautifulsoup4", version = "4.15.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
-    { name = "bedrock-agentcore" },
-    { name = "nest-asyncio" },
-    { name = "playwright" },
-]
-browserbase = [
-    { name = "browserbase" },
-]
-composio-core = [
-    { name = "composio-core" },
-]
-contextual = [
-    { name = "contextual-client" },
-    { name = "nest-asyncio" },
-]
-couchbase = [
-    { name = "couchbase" },
-]
-databricks-sdk = [
-    { name = "databricks-sdk" },
-]
-daytona = [
-    { name = "daytona" },
-]
-e2b = [
-    { name = "e2b" },
-    { name = "e2b-code-interpreter" },
-]
-exa-py = [
-    { name = "exa-py" },
-]
-firecrawl-py = [
-    { name = "firecrawl-py" },
-]
-github = [
-    { name = "gitpython" },
-    { name = "pygithub" },
-]
-hyperbrowser = [
-    { name = "hyperbrowser" },
-]
-linkup-sdk = [
-    { name = "linkup-sdk" },
-]
-mcp = [
-    { name = "mcp" },
-    { name = "mcpadapt", version = "0.1.19", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
-    { name = "mcpadapt", version = "0.1.20", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
-]
-mongodb = [
-    { name = "pymongo", version = "4.18.2", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
-    { name = "pymongo", version = "4.19.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
-]
-multion = [
-    { name = "multion" },
-]
-mysql = [
-    { name = "pymysql" },
-]
-oracledb = [
-    { name = "oracledb" },
-]
-oxylabs = [
-    { name = "oxylabs" },
-]
-patronus = [
-    { name = "patronus" },
-]
-postgresql = [
-    { name = "psycopg2-binary" },
-]
-qdrant-client = [
-    { name = "qdrant-client" },
-]
-rag = [
-    { name = "lxml" },
-    { name = "python-docx" },
-]
-scrapegraph-py = [
-    { name = "scrapegraph-py" },
-]
-scrapfly-sdk = [
-    { name = "scrapfly-sdk" },
-]
-selenium = [
-    { name = "selenium" },
-]
-serpapi = [
-    { name = "serpapi" },
-]
-singlestore = [
-    { name = "singlestoredb" },
-    { name = "sqlalchemy" },
-]
-snowflake = [
-    { name = "cryptography" },
-    { name = "snowflake-connector-python" },
-    { name = "snowflake-sqlalchemy" },
-]
-spider-client = [
-    { name = "spider-client" },
-]
-sqlalchemy = [
-    { name = "sqlalchemy" },
-]
-stagehand = [
-    { name = "stagehand" },
-]
-tavily-python = [
-    { name = "tavily-python" },
-]
-weaviate-client = [
-    { name = "weaviate-client", version = "4.16.2", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11' or (python_full_version >= '3.13' and platform_machine != 's390x')" },
-    { name = "weaviate-client", version = "4.21.3", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.11' and python_full_version < '3.13') or (python_full_version >= '3.13' and platform_machine == 's390x')" },
-]
-xml = [
-    { name = "nltk" },
-    { name = "unstructured", version = "0.18.32", source = { registry = "https://pypi.org/simple" }, extra = ["all-docs", "local-inference"], marker = "python_full_version < '3.11'" },
-    { name = "unstructured", version = "0.24.1", source = { registry = "https://pypi.org/simple" }, extra = ["all-docs", "local-inference"], marker = "python_full_version >= '3.11'" },
-]
-
-[package.metadata]
-requires-dist = [
-    { name = "azure-identity", marker = "extra == 'azure-documentdb'", specifier = ">=1.17.0,<2" },
-    { name = "beautifulsoup4", specifier = ">=4.13.4,<5" },
-    { name = "beautifulsoup4", marker = "extra == 'beautifulsoup4'", specifier = ">=4.12.3" },
-    { name = "beautifulsoup4", marker = "extra == 'bedrock'", specifier = ">=4.13.4" },
-    { name = "bedrock-agentcore", marker = "extra == 'bedrock'", specifier = ">=1.18.1,<2.0.0" },
-    { name = "browserbase", marker = "extra == 'browserbase'", specifier = ">=1.0.5" },
-    { name = "composio-core", marker = "extra == 'composio-core'", specifier = ">=0.6.11.post1" },
-    { name = "contextual-client", marker = "extra == 'contextual'", specifier = ">=0.1.0" },
-    { name = "couchbase", marker = "extra == 'couchbase'", specifier = ">=4.6.0" },
-    { name = "shards-ai-agents", editable = "lib/shards-ai-agents" },
-    { name = "cryptography", marker = "extra == 'snowflake'", specifier = ">=43.0.3" },
-    { name = "databricks-sdk", marker = "extra == 'databricks-sdk'", specifier = ">=0.46.0" },
-    { name = "daytona", marker = "extra == 'daytona'", specifier = "~=0.140.0" },
-    { name = "e2b", marker = "extra == 'e2b'", specifier = "~=2.20.0" },
-    { name = "e2b-code-interpreter", marker = "extra == 'e2b'", specifier = "~=2.6.0" },
-    { name = "exa-py", marker = "extra == 'exa-py'", specifier = ">=1.8.7" },
-    { name = "firecrawl-py", marker = "extra == 'firecrawl-py'", specifier = ">=1.8.0" },
-    { name = "gitpython", marker = "extra == 'github'", specifier = ">=3.2.1,<4" },
-    { name = "hyperbrowser", marker = "extra == 'hyperbrowser'", specifier = ">=0.18.0" },
-    { name = "langchain-apify", marker = "extra == 'apify'", specifier = ">=0.1.2,<1.0.0" },
-    { name = "linkup-sdk", marker = "extra == 'linkup-sdk'", specifier = ">=0.2.2" },
-    { name = "lxml", marker = "extra == 'rag'", specifier = ">=6.1.0,<7" },
-    { name = "mcp", marker = "extra == 'mcp'", specifier = ">=1.30.0,<2" },
-    { name = "mcpadapt", marker = "extra == 'mcp'", specifier = ">=0.1.9" },
-    { name = "multion", marker = "extra == 'multion'", specifier = ">=1.1.0" },
-    { name = "nest-asyncio", marker = "extra == 'bedrock'", specifier = ">=1.6.0" },
-    { name = "nest-asyncio", marker = "extra == 'contextual'", specifier = ">=1.6.0" },
-    { name = "nltk", marker = "extra == 'xml'", specifier = ">=3.10.3" },
-    { name = "oracledb", marker = "extra == 'oracledb'", specifier = ">=2.2.0" },
-    { name = "oxylabs", marker = "extra == 'oxylabs'", specifier = ">=2.0.0,<4" },
-    { name = "patronus", marker = "extra == 'patronus'", specifier = ">=0.0.16" },
-    { name = "playwright", marker = "extra == 'bedrock'", specifier = ">=1.52.0" },
-    { name = "psycopg2-binary", marker = "extra == 'postgresql'", specifier = ">=2.9.10" },
-    { name = "pygithub", marker = "extra == 'github'", specifier = "==1.59.1" },
-    { name = "pymongo", marker = "python_full_version >= '3.11' and extra == 'azure-documentdb'", specifier = ">=4.18.3" },
-    { name = "pymongo", marker = "python_full_version >= '3.11' and extra == 'mongodb'", specifier = ">=4.18.3" },
-    { name = "pymongo", marker = "python_full_version < '3.11' and extra == 'azure-documentdb'", specifier = ">=4.18.2,<4.18.3" },
-    { name = "pymongo", marker = "python_full_version < '3.11' and extra == 'mongodb'", specifier = ">=4.18.2,<4.18.3" },
-    { name = "pymupdf", specifier = "~=1.26.6" },
-    { name = "pymysql", marker = "extra == 'mysql'", specifier = ">=1.1.1" },
-    { name = "python-docx", specifier = "~=1.2.0" },
-    { name = "python-docx", marker = "extra == 'rag'", specifier = ">=1.1.0" },
-    { name = "pytube", specifier = "~=15.0.0" },
-    { name = "qdrant-client", marker = "extra == 'qdrant-client'", specifier = ">=1.12.1" },
-    { name = "requests", specifier = ">=2.33.0,<3" },
-    { name = "scrapegraph-py", marker = "extra == 'scrapegraph-py'", specifier = ">=1.9.0,<2" },
-    { name = "scrapfly-sdk", marker = "extra == 'scrapfly-sdk'", specifier = ">=0.8.19" },
-    { name = "selenium", marker = "extra == 'selenium'", specifier = ">=4.27.1" },
-    { name = "serpapi", marker = "extra == 'serpapi'", specifier = ">=0.1.5" },
-    { name = "singlestoredb", marker = "extra == 'singlestore'", specifier = ">=1.12.4" },
-    { name = "snowflake-connector-python", marker = "extra == 'snowflake'", specifier = ">=4.7.3,<5" },
-    { name = "snowflake-sqlalchemy", marker = "extra == 'snowflake'", specifier = ">=1.11.0" },
-    { name = "spider-client", marker = "extra == 'spider-client'", specifier = ">=0.1.25" },
-    { name = "sqlalchemy", marker = "extra == 'singlestore'", specifier = ">=2.0.40" },
-    { name = "sqlalchemy", marker = "extra == 'sqlalchemy'", specifier = ">=2.0.35" },
-    { name = "stagehand", marker = "extra == 'stagehand'", specifier = ">=0.4.1" },
-    { name = "tavily-python", marker = "extra == 'tavily-python'", specifier = "~=0.7.14" },
-    { name = "tiktoken", specifier = ">=0.8.0,<0.13" },
-    { name = "unstructured", extras = ["all-docs", "local-inference"], marker = "python_full_version >= '3.11' and extra == 'xml'", specifier = ">=0.24.0" },
-    { name = "unstructured", extras = ["all-docs", "local-inference"], marker = "python_full_version < '3.11' and extra == 'xml'", specifier = ">=0.17.2" },
-    { name = "weaviate-client", marker = "extra == 'weaviate-client'", specifier = ">=4.10.2" },
-    { name = "youtube-transcript-api", specifier = "~=1.2.2" },
-]
-provides-extras = ["apify", "azure-documentdb", "beautifulsoup4", "bedrock", "browserbase", "composio-core", "contextual", "couchbase", "databricks-sdk", "daytona", "e2b", "exa-py", "firecrawl-py", "github", "hyperbrowser", "linkup-sdk", "mcp", "mongodb", "multion", "mysql", "oracledb", "oxylabs", "patronus", "postgresql", "qdrant-client", "rag", "scrapegraph-py", "scrapfly-sdk", "selenium", "serpapi", "singlestore", "snowflake", "spider-client", "sqlalchemy", "stagehand", "tavily-python", "weaviate-client", "xml"]
-
-[[package]]
 name = "cryptography"
 version = "50.0.0"
 source = { registry = "https://pypi.org/simple" }
@@ -9105,6 +8598,513 @@ wheels = [
 ]
 
 [[package]]
+name = "shards-ai-agents"
+source = { editable = "lib/shards-ai-agents" }
+dependencies = [
+    { name = "aiofiles" },
+    { name = "aiosqlite" },
+    { name = "appdirs" },
+    { name = "cel-python" },
+    { name = "chromadb" },
+    { name = "click" },
+    { name = "httpx" },
+    { name = "instructor" },
+    { name = "json-repair" },
+    { name = "json5" },
+    { name = "jsonref" },
+    { name = "lancedb" },
+    { name = "mcp" },
+    { name = "oauthlib" },
+    { name = "openai" },
+    { name = "openpyxl" },
+    { name = "opentelemetry-api" },
+    { name = "opentelemetry-exporter-otlp-proto-http" },
+    { name = "opentelemetry-sdk" },
+    { name = "pdfplumber" },
+    { name = "portalocker" },
+    { name = "pydantic" },
+    { name = "pydantic-settings" },
+    { name = "pyjwt" },
+    { name = "python-dotenv" },
+    { name = "pyyaml" },
+    { name = "regex" },
+    { name = "shards-ai-agents-cli" },
+    { name = "shards-ai-agents-core" },
+    { name = "tokenizers" },
+    { name = "tomli" },
+    { name = "tomli-w" },
+]
+
+[package.optional-dependencies]
+a2a = [
+    { name = "a2a-sdk" },
+    { name = "aiocache", extra = ["memcached", "redis"] },
+    { name = "httpx-auth" },
+    { name = "httpx-sse" },
+]
+anthropic = [
+    { name = "anthropic" },
+]
+aws = [
+    { name = "aiobotocore" },
+    { name = "boto3" },
+]
+azure-ai-inference = [
+    { name = "azure-ai-inference" },
+    { name = "azure-identity" },
+]
+bedrock = [
+    { name = "aiobotocore" },
+    { name = "boto3" },
+]
+docling = [
+    { name = "docling" },
+    { name = "docling-core", extra = ["chunking"] },
+]
+embeddings = [
+    { name = "tiktoken" },
+]
+file-processing = [
+    { name = "shards-ai-agents-files" },
+]
+google-genai = [
+    { name = "google-genai" },
+]
+litellm = [
+    { name = "litellm" },
+]
+mem0 = [
+    { name = "mem0ai" },
+]
+openpyxl = [
+    { name = "openpyxl" },
+]
+pandas = [
+    { name = "pandas" },
+]
+qdrant = [
+    { name = "qdrant-client", extra = ["fastembed"] },
+]
+qdrant-edge = [
+    { name = "qdrant-edge-py" },
+]
+tools = [
+    { name = "shards-ai-agents-tools" },
+]
+voyageai = [
+    { name = "voyageai" },
+]
+watson = [
+    { name = "ibm-watsonx-ai" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "a2a-sdk", marker = "extra == 'a2a'", specifier = "~=0.3.10" },
+    { name = "aiobotocore", marker = "extra == 'aws'", specifier = "~=3.8.0" },
+    { name = "aiobotocore", marker = "extra == 'bedrock'", specifier = "~=3.8.0" },
+    { name = "aiocache", extras = ["memcached", "redis"], marker = "extra == 'a2a'", specifier = "~=0.12.3" },
+    { name = "aiofiles", specifier = "~=24.1.0" },
+    { name = "aiosqlite", specifier = "~=0.21.0" },
+    { name = "anthropic", marker = "extra == 'anthropic'", specifier = "~=0.73.0" },
+    { name = "appdirs", specifier = "~=1.4.4" },
+    { name = "azure-ai-inference", marker = "extra == 'azure-ai-inference'", specifier = "~=1.0.0b9" },
+    { name = "azure-identity", marker = "extra == 'azure-ai-inference'", specifier = ">=1.17.0,<2" },
+    { name = "boto3", marker = "extra == 'aws'", specifier = "~=1.43.46" },
+    { name = "boto3", marker = "extra == 'bedrock'", specifier = "~=1.43.46" },
+    { name = "cel-python", specifier = ">=0.5.0,<0.6" },
+    { name = "chromadb", specifier = "~=1.5.9" },
+    { name = "click", specifier = ">=8.1.7,<9" },
+    { name = "docling", marker = "extra == 'docling'", specifier = "~=2.132.0" },
+    { name = "docling-core", extras = ["chunking"], marker = "extra == 'docling'", specifier = ">=2.98.0,<3" },
+    { name = "google-genai", marker = "extra == 'google-genai'", specifier = "~=1.65.0" },
+    { name = "httpx", specifier = "~=0.28.1" },
+    { name = "httpx-auth", marker = "extra == 'a2a'", specifier = "~=0.23.1" },
+    { name = "httpx-sse", marker = "extra == 'a2a'", specifier = "~=0.4.0" },
+    { name = "ibm-watsonx-ai", marker = "extra == 'watson'", specifier = "~=1.3.39" },
+    { name = "instructor", specifier = ">=1.3.3,<1.16" },
+    { name = "json-repair", specifier = "~=0.60.1" },
+    { name = "json5", specifier = "~=0.10.0" },
+    { name = "jsonref", specifier = "~=1.1.0" },
+    { name = "lancedb", specifier = ">=0.33.0,<1.0.0" },
+    { name = "litellm", marker = "extra == 'litellm'", specifier = ">=1.100.4,<1.100.5" },
+    { name = "mcp", specifier = ">=1.30.0,<2" },
+    { name = "mem0ai", marker = "extra == 'mem0'", specifier = ">=2.0.0,<3" },
+    { name = "oauthlib", specifier = ">=4.0.0,<5" },
+    { name = "openai", specifier = ">=2.30.0,<3" },
+    { name = "openpyxl", specifier = "~=3.1.5" },
+    { name = "openpyxl", marker = "extra == 'openpyxl'", specifier = "~=3.1.5" },
+    { name = "opentelemetry-api", specifier = ">=1.45.1,<2" },
+    { name = "opentelemetry-exporter-otlp-proto-http", specifier = ">=1.45.1,<2" },
+    { name = "opentelemetry-sdk", specifier = ">=1.45.1,<2" },
+    { name = "pandas", marker = "extra == 'pandas'", specifier = "~=2.2.3" },
+    { name = "pdfplumber", specifier = "~=0.11.4" },
+    { name = "portalocker", specifier = "~=2.7.0" },
+    { name = "pydantic", specifier = ">=2.11.9,<2.13" },
+    { name = "pydantic-settings", specifier = ">=2.14.2,<3" },
+    { name = "pyjwt", specifier = ">=2.15.0,<3" },
+    { name = "python-dotenv", specifier = ">=1.2.2,<2" },
+    { name = "pyyaml", specifier = "~=6.0" },
+    { name = "qdrant-client", extras = ["fastembed"], marker = "extra == 'qdrant'", specifier = "~=1.14.3" },
+    { name = "qdrant-edge-py", marker = "extra == 'qdrant-edge'", specifier = ">=0.6.0" },
+    { name = "regex", specifier = "~=2026.1.15" },
+    { name = "shards-ai-agents-cli", editable = "lib/cli" },
+    { name = "shards-ai-agents-core", editable = "lib/shards-ai-agents-core" },
+    { name = "shards-ai-agents-files", marker = "extra == 'file-processing'", editable = "lib/shards-ai-agents-files" },
+    { name = "shards-ai-agents-tools", marker = "extra == 'tools'", editable = "lib/shards-ai-agents-tools" },
+    { name = "tiktoken", marker = "extra == 'embeddings'", specifier = ">=0.8.0,<0.13" },
+    { name = "tokenizers", specifier = ">=0.21,<1" },
+    { name = "tomli", specifier = "~=2.0.2" },
+    { name = "tomli-w", specifier = "~=1.1.0" },
+    { name = "voyageai", marker = "extra == 'voyageai'", specifier = "~=0.3.5" },
+]
+provides-extras = ["a2a", "anthropic", "aws", "azure-ai-inference", "bedrock", "docling", "embeddings", "file-processing", "google-genai", "litellm", "mem0", "openpyxl", "pandas", "qdrant", "qdrant-edge", "tools", "voyageai", "watson"]
+
+[[package]]
+name = "shards-ai-agents-cli"
+source = { editable = "lib/cli" }
+dependencies = [
+    { name = "appdirs" },
+    { name = "certifi" },
+    { name = "click" },
+    { name = "cryptography" },
+    { name = "httpx" },
+    { name = "packaging" },
+    { name = "pydantic" },
+    { name = "pydantic-settings" },
+    { name = "pyjwt" },
+    { name = "python-dotenv" },
+    { name = "rich" },
+    { name = "shards-ai-agents-core" },
+    { name = "textual" },
+    { name = "tomli" },
+    { name = "tomli-w" },
+    { name = "uv" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "appdirs", specifier = "~=1.4.4" },
+    { name = "certifi", specifier = ">=2026.10.18" },
+    { name = "click", specifier = ">=8.1.7,<9" },
+    { name = "cryptography", specifier = ">=42.0" },
+    { name = "httpx", specifier = "~=0.28.1" },
+    { name = "packaging", specifier = ">=23.0" },
+    { name = "pydantic", specifier = ">=2.11.9,<2.13" },
+    { name = "pydantic-settings", specifier = ">=2.14.2,<3" },
+    { name = "pyjwt", specifier = ">=2.15.0,<3" },
+    { name = "python-dotenv", specifier = ">=1.2.2,<2" },
+    { name = "rich", specifier = ">=13.7.1" },
+    { name = "shards-ai-agents-core", editable = "lib/shards-ai-agents-core" },
+    { name = "textual", specifier = ">=7.5.0" },
+    { name = "tomli", specifier = "~=2.0.2" },
+    { name = "tomli-w", specifier = "~=1.1.0" },
+    { name = "uv", specifier = ">=0.13.4,<1" },
+]
+
+[[package]]
+name = "shards-ai-agents-core"
+source = { editable = "lib/shards-ai-agents-core" }
+dependencies = [
+    { name = "appdirs" },
+    { name = "cryptography" },
+    { name = "httpx" },
+    { name = "opentelemetry-api" },
+    { name = "opentelemetry-exporter-otlp-proto-http" },
+    { name = "opentelemetry-sdk" },
+    { name = "packaging" },
+    { name = "portalocker" },
+    { name = "pydantic" },
+    { name = "pyjwt" },
+    { name = "rich" },
+    { name = "tomli" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "appdirs", specifier = "~=1.4.4" },
+    { name = "cryptography", specifier = ">=42.0" },
+    { name = "httpx", specifier = "~=0.28.1" },
+    { name = "opentelemetry-api", specifier = ">=1.45.1,<2" },
+    { name = "opentelemetry-exporter-otlp-proto-http", specifier = ">=1.45.1,<2" },
+    { name = "opentelemetry-sdk", specifier = ">=1.45.1,<2" },
+    { name = "packaging", specifier = ">=23.0" },
+    { name = "portalocker", specifier = "~=2.7.0" },
+    { name = "pydantic", specifier = ">=2.11.9,<2.13" },
+    { name = "pyjwt", specifier = ">=2.15.0,<3" },
+    { name = "rich", specifier = ">=13.7.1" },
+    { name = "tomli", specifier = "~=2.0.2" },
+]
+
+[[package]]
+name = "shards-ai-agents-devtools"
+source = { editable = "lib/devtools" }
+dependencies = [
+    { name = "click" },
+    { name = "openai" },
+    { name = "pygithub" },
+    { name = "python-dotenv" },
+    { name = "pyyaml" },
+    { name = "rich" },
+    { name = "tomlkit" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "click", specifier = ">=8.1.7,<9" },
+    { name = "openai", specifier = ">=1.83.0,<3" },
+    { name = "pygithub", specifier = "~=1.59.1" },
+    { name = "python-dotenv", specifier = ">=1.2.2,<2" },
+    { name = "pyyaml", specifier = "~=6.0" },
+    { name = "rich", specifier = ">=13.9.4" },
+    { name = "tomlkit", specifier = "~=0.13.2" },
+]
+
+[[package]]
+name = "shards-ai-agents-files"
+source = { editable = "lib/shards-ai-agents-files" }
+dependencies = [
+    { name = "aiocache" },
+    { name = "aiofiles" },
+    { name = "av" },
+    { name = "pillow", version = "12.3.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
+    { name = "pillow", version = "13.0.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
+    { name = "pypdf" },
+    { name = "python-magic" },
+    { name = "tinytag" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "aiocache", specifier = "~=0.12.3" },
+    { name = "aiofiles", specifier = "~=24.1.0" },
+    { name = "av", specifier = "~=13.0.0" },
+    { name = "pillow", marker = "python_full_version < '3.11'", specifier = ">=12.3.0,<13" },
+    { name = "pillow", marker = "python_full_version >= '3.11'", specifier = ">=13.0.0" },
+    { name = "pypdf", specifier = ">=6.21.2,<7" },
+    { name = "python-magic", specifier = ">=0.4.27" },
+    { name = "tinytag", specifier = ">=2.3.0,<3" },
+]
+
+[[package]]
+name = "shards-ai-agents-tools"
+source = { editable = "lib/shards-ai-agents-tools" }
+dependencies = [
+    { name = "beautifulsoup4", version = "4.13.5", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
+    { name = "beautifulsoup4", version = "4.15.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
+    { name = "pymupdf" },
+    { name = "python-docx" },
+    { name = "pytube" },
+    { name = "requests" },
+    { name = "shards-ai-agents" },
+    { name = "tiktoken" },
+    { name = "youtube-transcript-api" },
+]
+
+[package.optional-dependencies]
+apify = [
+    { name = "langchain-apify" },
+]
+azure-documentdb = [
+    { name = "azure-identity" },
+    { name = "pymongo", version = "4.18.2", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
+    { name = "pymongo", version = "4.19.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
+]
+beautifulsoup4 = [
+    { name = "beautifulsoup4", version = "4.13.5", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
+    { name = "beautifulsoup4", version = "4.15.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
+]
+bedrock = [
+    { name = "beautifulsoup4", version = "4.13.5", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
+    { name = "beautifulsoup4", version = "4.15.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
+    { name = "bedrock-agentcore" },
+    { name = "nest-asyncio" },
+    { name = "playwright" },
+]
+browserbase = [
+    { name = "browserbase" },
+]
+composio-core = [
+    { name = "composio-core" },
+]
+contextual = [
+    { name = "contextual-client" },
+    { name = "nest-asyncio" },
+]
+couchbase = [
+    { name = "couchbase" },
+]
+databricks-sdk = [
+    { name = "databricks-sdk" },
+]
+daytona = [
+    { name = "daytona" },
+]
+e2b = [
+    { name = "e2b" },
+    { name = "e2b-code-interpreter" },
+]
+exa-py = [
+    { name = "exa-py" },
+]
+firecrawl-py = [
+    { name = "firecrawl-py" },
+]
+github = [
+    { name = "gitpython" },
+    { name = "pygithub" },
+]
+hyperbrowser = [
+    { name = "hyperbrowser" },
+]
+linkup-sdk = [
+    { name = "linkup-sdk" },
+]
+mcp = [
+    { name = "mcp" },
+    { name = "mcpadapt", version = "0.1.19", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
+    { name = "mcpadapt", version = "0.1.20", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
+]
+mongodb = [
+    { name = "pymongo", version = "4.18.2", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
+    { name = "pymongo", version = "4.19.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
+]
+multion = [
+    { name = "multion" },
+]
+mysql = [
+    { name = "pymysql" },
+]
+oracledb = [
+    { name = "oracledb" },
+]
+oxylabs = [
+    { name = "oxylabs" },
+]
+patronus = [
+    { name = "patronus" },
+]
+postgresql = [
+    { name = "psycopg2-binary" },
+]
+qdrant-client = [
+    { name = "qdrant-client" },
+]
+rag = [
+    { name = "lxml" },
+    { name = "python-docx" },
+]
+scrapegraph-py = [
+    { name = "scrapegraph-py" },
+]
+scrapfly-sdk = [
+    { name = "scrapfly-sdk" },
+]
+selenium = [
+    { name = "selenium" },
+]
+serpapi = [
+    { name = "serpapi" },
+]
+singlestore = [
+    { name = "singlestoredb" },
+    { name = "sqlalchemy" },
+]
+snowflake = [
+    { name = "cryptography" },
+    { name = "snowflake-connector-python" },
+    { name = "snowflake-sqlalchemy" },
+]
+spider-client = [
+    { name = "spider-client" },
+]
+sqlalchemy = [
+    { name = "sqlalchemy" },
+]
+stagehand = [
+    { name = "stagehand" },
+]
+tavily-python = [
+    { name = "tavily-python" },
+]
+weaviate-client = [
+    { name = "weaviate-client", version = "4.16.2", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11' or (python_full_version >= '3.13' and platform_machine != 's390x')" },
+    { name = "weaviate-client", version = "4.21.3", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.11' and python_full_version < '3.13') or (python_full_version >= '3.13' and platform_machine == 's390x')" },
+]
+xml = [
+    { name = "nltk" },
+    { name = "unstructured", version = "0.18.32", source = { registry = "https://pypi.org/simple" }, extra = ["all-docs", "local-inference"], marker = "python_full_version < '3.11'" },
+    { name = "unstructured", version = "0.24.1", source = { registry = "https://pypi.org/simple" }, extra = ["all-docs", "local-inference"], marker = "python_full_version >= '3.11'" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "azure-identity", marker = "extra == 'azure-documentdb'", specifier = ">=1.17.0,<2" },
+    { name = "beautifulsoup4", specifier = ">=4.13.4,<5" },
+    { name = "beautifulsoup4", marker = "extra == 'beautifulsoup4'", specifier = ">=4.12.3" },
+    { name = "beautifulsoup4", marker = "extra == 'bedrock'", specifier = ">=4.13.4" },
+    { name = "bedrock-agentcore", marker = "extra == 'bedrock'", specifier = ">=1.18.1,<2.0.0" },
+    { name = "browserbase", marker = "extra == 'browserbase'", specifier = ">=1.0.5" },
+    { name = "composio-core", marker = "extra == 'composio-core'", specifier = ">=0.6.11.post1" },
+    { name = "contextual-client", marker = "extra == 'contextual'", specifier = ">=0.1.0" },
+    { name = "couchbase", marker = "extra == 'couchbase'", specifier = ">=4.6.0" },
+    { name = "cryptography", marker = "extra == 'snowflake'", specifier = ">=43.0.3" },
+    { name = "databricks-sdk", marker = "extra == 'databricks-sdk'", specifier = ">=0.46.0" },
+    { name = "daytona", marker = "extra == 'daytona'", specifier = "~=0.140.0" },
+    { name = "e2b", marker = "extra == 'e2b'", specifier = "~=2.20.0" },
+    { name = "e2b-code-interpreter", marker = "extra == 'e2b'", specifier = "~=2.6.0" },
+    { name = "exa-py", marker = "extra == 'exa-py'", specifier = ">=1.8.7" },
+    { name = "firecrawl-py", marker = "extra == 'firecrawl-py'", specifier = ">=1.8.0" },
+    { name = "gitpython", marker = "extra == 'github'", specifier = ">=3.2.1,<4" },
+    { name = "hyperbrowser", marker = "extra == 'hyperbrowser'", specifier = ">=0.18.0" },
+    { name = "langchain-apify", marker = "extra == 'apify'", specifier = ">=0.1.2,<1.0.0" },
+    { name = "linkup-sdk", marker = "extra == 'linkup-sdk'", specifier = ">=0.2.2" },
+    { name = "lxml", marker = "extra == 'rag'", specifier = ">=6.1.0,<7" },
+    { name = "mcp", marker = "extra == 'mcp'", specifier = ">=1.30.0,<2" },
+    { name = "mcpadapt", marker = "extra == 'mcp'", specifier = ">=0.1.9" },
+    { name = "multion", marker = "extra == 'multion'", specifier = ">=1.1.0" },
+    { name = "nest-asyncio", marker = "extra == 'bedrock'", specifier = ">=1.6.0" },
+    { name = "nest-asyncio", marker = "extra == 'contextual'", specifier = ">=1.6.0" },
+    { name = "nltk", marker = "extra == 'xml'", specifier = ">=3.10.3" },
+    { name = "oracledb", marker = "extra == 'oracledb'", specifier = ">=2.2.0" },
+    { name = "oxylabs", marker = "extra == 'oxylabs'", specifier = ">=2.0.0,<4" },
+    { name = "patronus", marker = "extra == 'patronus'", specifier = ">=0.0.16" },
+    { name = "playwright", marker = "extra == 'bedrock'", specifier = ">=1.52.0" },
+    { name = "psycopg2-binary", marker = "extra == 'postgresql'", specifier = ">=2.9.10" },
+    { name = "pygithub", marker = "extra == 'github'", specifier = "==1.59.1" },
+    { name = "pymongo", marker = "python_full_version >= '3.11' and extra == 'azure-documentdb'", specifier = ">=4.18.3" },
+    { name = "pymongo", marker = "python_full_version >= '3.11' and extra == 'mongodb'", specifier = ">=4.18.3" },
+    { name = "pymongo", marker = "python_full_version < '3.11' and extra == 'azure-documentdb'", specifier = ">=4.18.2,<4.18.3" },
+    { name = "pymongo", marker = "python_full_version < '3.11' and extra == 'mongodb'", specifier = ">=4.18.2,<4.18.3" },
+    { name = "pymupdf", specifier = "~=1.26.6" },
+    { name = "pymysql", marker = "extra == 'mysql'", specifier = ">=1.1.1" },
+    { name = "python-docx", specifier = "~=1.2.0" },
+    { name = "python-docx", marker = "extra == 'rag'", specifier = ">=1.1.0" },
+    { name = "pytube", specifier = "~=15.0.0" },
+    { name = "qdrant-client", marker = "extra == 'qdrant-client'", specifier = ">=1.12.1" },
+    { name = "requests", specifier = ">=2.33.0,<3" },
+    { name = "scrapegraph-py", marker = "extra == 'scrapegraph-py'", specifier = ">=1.9.0,<2" },
+    { name = "scrapfly-sdk", marker = "extra == 'scrapfly-sdk'", specifier = ">=0.8.19" },
+    { name = "selenium", marker = "extra == 'selenium'", specifier = ">=4.27.1" },
+    { name = "serpapi", marker = "extra == 'serpapi'", specifier = ">=0.1.5" },
+    { name = "shards-ai-agents", editable = "lib/shards-ai-agents" },
+    { name = "singlestoredb", marker = "extra == 'singlestore'", specifier = ">=1.12.4" },
+    { name = "snowflake-connector-python", marker = "extra == 'snowflake'", specifier = ">=4.7.3,<5" },
+    { name = "snowflake-sqlalchemy", marker = "extra == 'snowflake'", specifier = ">=1.11.0" },
+    { name = "spider-client", marker = "extra == 'spider-client'", specifier = ">=0.1.25" },
+    { name = "sqlalchemy", marker = "extra == 'singlestore'", specifier = ">=2.0.40" },
+    { name = "sqlalchemy", marker = "extra == 'sqlalchemy'", specifier = ">=2.0.35" },
+    { name = "stagehand", marker = "extra == 'stagehand'", specifier = ">=0.4.1" },
+    { name = "tavily-python", marker = "extra == 'tavily-python'", specifier = "~=0.7.14" },
+    { name = "tiktoken", specifier = ">=0.8.0,<0.13" },
+    { name = "unstructured", extras = ["all-docs", "local-inference"], marker = "python_full_version >= '3.11' and extra == 'xml'", specifier = ">=0.24.0" },
+    { name = "unstructured", extras = ["all-docs", "local-inference"], marker = "python_full_version < '3.11' and extra == 'xml'", specifier = ">=0.17.2" },
+    { name = "weaviate-client", marker = "extra == 'weaviate-client'", specifier = ">=4.10.2" },
+    { name = "youtube-transcript-api", specifier = "~=1.2.2" },
+]
+provides-extras = ["apify", "azure-documentdb", "beautifulsoup4", "bedrock", "browserbase", "composio-core", "contextual", "couchbase", "databricks-sdk", "daytona", "e2b", "exa-py", "firecrawl-py", "github", "hyperbrowser", "linkup-sdk", "mcp", "mongodb", "multion", "mysql", "oracledb", "oxylabs", "patronus", "postgresql", "qdrant-client", "rag", "scrapegraph-py", "scrapfly-sdk", "selenium", "serpapi", "singlestore", "snowflake", "spider-client", "sqlalchemy", "stagehand", "tavily-python", "weaviate-client", "xml"]
+
+[[package]]
 name = "shellingham"
 version = "1.5.4"
 source = { registry = "https://pypi.org/simple" }
@@ -10042,11 +10042,11 @@ wheels = [
 
 [[package]]
 name = "types-aiofiles"
-version = "25.1.0.20260518"
+version = "25.1.0.20261107"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/df/42/f5b9b90162d2196f016b87228d6bf43f2c2c0c6501bfd5415001b3eb68bb/types_aiofiles-25.1.0.20260518.tar.gz", hash = "sha256:c0c95eb78755d4fa7b397d4f0332c632714dd7cd0d17f49b96e31d4d7a8d8c76", size = 14891, upload-time = "2026-05-18T06:05:27.804Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/2a/9f/cdf871ea61e1ad03a0753ed5343a2a9f5992aadc30afa5f4ca3e76a879f5/types_aiofiles-25.1.0.20261107.tar.gz", hash = "sha256:c34fd0f3a73ea630e383f5b5a6d3cc309494cfedade22f7b0e83e02fc5f487f1", size = 15115, upload-time = "2026-11-07T07:55:25.412Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ca/3d/7a9ed9faafeae3aa3b5bc22fa5b979ff9cf3c83ecbe919b58eae07795b8c/types_aiofiles-25.1.0.20260518-py3-none-any.whl", hash = "sha256:f776bdfb4bec17f743d9ef042e61edf03bdcc7821fc08556fba9b63d873fdea9", size = 14377, upload-time = "2026-05-18T06:05:26.871Z" },
+    { url = "https://files.pythonhosted.org/packages/20/e3/4d3b636b25b4e1f7fb2836e773abe8bc01890c519252eec082906cd5662b/types_aiofiles-25.1.0.20261107-py3-none-any.whl", hash = "sha256:1401114ecf3764eb1c0f6bb175e9ceb8d1741311394dee384d8642f5b3be9b46", size = 14403, upload-time = "2026-11-07T07:55:24.512Z" },
 ]
 
 [[package]]
